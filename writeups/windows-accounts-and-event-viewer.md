@@ -37,5 +37,4 @@ These IDs are for Windows only.
 
 Disable instead of delete, so the history stays for the investigation.
 
-## My own words
-(Write 1 or 2 sentences here about what you found interesting.)
+
