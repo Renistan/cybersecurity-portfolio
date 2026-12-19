@@ -6,3 +6,4 @@ Hi, I'm Renistan rosairo, a BSc IT (Cyber Security) student at SLIIT.
 
 - [Introduction to Cyber Security](writeups/intro-to-cyber-security.md)
 
+- [Linux Basics](writeups/linux-basics.md)
