@@ -33,5 +33,4 @@ A page that is not linked anywhere is not the same as a page that is secured.
 Files leak information about themselves (metadata) even when their visible content looks harmless.
 Both are examples of OSINT: gathering useful information about a target using only what's already public, no hacking required.
 
-## My own words
-(Write 1-2 sentences here about what you found most useful or interesting.)
+
